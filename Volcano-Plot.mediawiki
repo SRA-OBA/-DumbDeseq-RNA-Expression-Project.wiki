@@ -1,0 +1,2 @@
+Welcome to the -DumbDeseq-RNA-Expression-Project wiki!
+![RNA project Volcano plot](https://github.com/user-attachments/assets/c8953689-d135-4cfb-a4b9-3e6c9bdc4ce8)
